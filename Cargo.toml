@@ -9,7 +9,7 @@ license = "MIT"
 [dependencies]
 anyhow = "1"
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
-eframe = { version = "0.37", default-features = false, features = [
+eframe = { version = "0.38", default-features = false, features = [
     "glow",
     "default_fonts",
     "clipboard",
