@@ -30,7 +30,7 @@ winit = "0.30"
 winresource = "0.1"
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = ["Win32_System_Console"] }
+windows-sys = { version = "0.101", features = ["Win32_System_Console"] }
 
 [profile.dev.package."*"]
 opt-level = 2
